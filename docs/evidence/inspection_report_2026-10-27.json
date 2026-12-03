@@ -1,0 +1,464 @@
+{
+ "robust04": {
+  "mteb1.7.27": {
+   "queries": {
+    "n": 52,
+    "columns": [
+     "_id",
+     "text",
+     "instruction_og",
+     "instruction_changed",
+     "short_query",
+     "keywords"
+    ],
+    "empty_instruction_og": 0,
+    "empty_instruction_changed": 0,
+    "identical_og_changed": 0,
+    "duplicate_ids": 0,
+    "sample": {
+     "id": "305",
+     "instruction_og": "A relevant document will contain information on the  crashworthiness of a given vehicle or vehicles that  can be used to draw a comparison with other vehicles. ",
+     "instruction_changed": "A relevant document will contain information on the  crashworthiness of a given vehicle or vehicles that  can be used to draw a comparison with other vehicles. "
+    }
+   },
+   "qrels": {
+    "rows_og": 18465,
+    "rows_changed": 18465,
+    "same_key_set": true,
+    "only_in_og": 0,
+    "only_in_changed": 0,
+    "score_values_og": {
+     "0.0": 16713,
+     "1.0": 1439,
+     "2.0": 313
+    },
+    "score_values_changed": {
+     "0.0": 17435,
+     "1.0": 849,
+     "2.0": 181
+    },
+    "relevant_og": 1752,
+    "relevant_changed": 1030,
+    "query_ids_match_queries": true
+   },
+   "changed_docs": {
+    "total": 722,
+    "narrowing_og_rel_to_changed_nonrel": 722,
+    "widening_og_nonrel_to_changed_rel": 0,
+    "regrade_both_rel": 0,
+    "per_query": {
+     "min": 1,
+     "median": 11.5,
+     "max": 43,
+     "n": 52
+    },
+    "queries_with_zero_changed": 0
+   },
+   "top_ranked": {
+    "columns": [
+     "qid",
+     "pid"
+    ],
+    "queries": 52,
+    "pool_size": {
+     "min": 1000,
+     "median": 1000.0,
+     "max": 1000,
+     "n": 52
+    },
+    "frac_judged_in_pool": 1.0,
+    "frac_relevant_og_in_pool": 1.0,
+    "frac_changed_docs_in_pool": 1.0,
+    "query_ids_match_queries": true
+   },
+   "corpus": {
+    "n_docs": 47492,
+    "sample_ids": [
+     "FBIS3-10017_1",
+     "FBIS3-10026_0",
+     "FBIS3-10029_0"
+    ],
+    "frac_pool_ids_in_corpus": 1.0,
+    "frac_qrel_docs_in_corpus": 1.0
+   },
+   "flags": []
+  },
+  "mteb2.26.23": {
+   "configs": {
+    "corpus": {
+     "rows": 47492,
+     "columns": [
+      "id",
+      "title",
+      "text"
+     ]
+    },
+    "instruction": {
+     "rows": 104,
+     "columns": [
+      "query-id",
+      "instruction"
+     ]
+    },
+    "qrel_diff": {
+     "rows": 52,
+     "columns": [
+      "query-id",
+      "corpus-ids"
+     ]
+    },
+    "qrels": {
+     "rows": 36930,
+     "columns": [
+      "query-id",
+      "corpus-id",
+      "score"
+     ]
+    },
+    "queries": {
+     "rows": 104,
+     "columns": [
+      "id",
+      "text",
+      "instruction"
+     ]
+    },
+    "top_ranked": {
+     "rows": 104,
+     "columns": [
+      "query-id",
+      "corpus-ids"
+     ]
+    }
+   },
+   "has_instruction_config": true,
+   "relevant_by_variant_suffix": {
+    "changed": 1030,
+    "og": 1752
+   },
+   "qrel_diff_pairs": 722
+  },
+  "cross_version": {
+   "changed_pairs_v1": 722,
+   "changed_pairs_v2": 722,
+   "identical_sets": true,
+   "only_v1": 0,
+   "only_v2": 0,
+   "v1_relevant": {
+    "og": 1752,
+    "changed": 1030
+   },
+   "v2_relevant": {
+    "changed": 1030,
+    "og": 1752
+   }
+  }
+ },
+ "core17": {
+  "mteb1.7.27": {
+   "queries": {
+    "n": 20,
+    "columns": [
+     "_id",
+     "text",
+     "instruction_og",
+     "instruction_changed",
+     "short_query",
+     "keywords"
+    ],
+    "empty_instruction_og": 0,
+    "empty_instruction_changed": 0,
+    "identical_og_changed": 0,
+    "duplicate_ids": 0,
+    "sample": {
+     "id": "310",
+     "instruction_og": "Persons living near radio towers and more recently persons using car (mobile) phones have been diagnosed with brain cancer. The argument rages regarding the dir",
+     "instruction_changed": "Persons living near radio towers and more recently persons using car (mobile) phones have been diagnosed with brain cancer. The argument rages regarding the dir"
+    }
+   },
+   "qrels": {
+    "rows_og": 4740,
+    "rows_changed": 4740,
+    "same_key_set": true,
+    "only_in_og": 0,
+    "only_in_changed": 0,
+    "score_values_og": {
+     "0.0": 3650,
+     "1.0": 808,
+     "2.0": 282
+    },
+    "score_values_changed": {
+     "0.0": 4086,
+     "1.0": 499,
+     "2.0": 155
+    },
+    "relevant_og": 1090,
+    "relevant_changed": 654,
+    "query_ids_match_queries": true
+   },
+   "changed_docs": {
+    "total": 436,
+    "narrowing_og_rel_to_changed_nonrel": 436,
+    "widening_og_nonrel_to_changed_rel": 0,
+    "regrade_both_rel": 0,
+    "per_query": {
+     "min": 3,
+     "median": 22.0,
+     "max": 47,
+     "n": 20
+    },
+    "queries_with_zero_changed": 0
+   },
+   "top_ranked": {
+    "columns": [
+     "qid",
+     "pid"
+    ],
+    "queries": 20,
+    "pool_size": {
+     "min": 1000,
+     "median": 1000.0,
+     "max": 1000,
+     "n": 20
+    },
+    "frac_judged_in_pool": 1.0,
+    "frac_relevant_og_in_pool": 1.0,
+    "frac_changed_docs_in_pool": 1.0,
+    "query_ids_match_queries": true
+   },
+   "corpus": {
+    "n_docs": 19899,
+    "sample_ids": [
+     "1000079_2",
+     "1000085_1",
+     "1000193_1"
+    ],
+    "frac_pool_ids_in_corpus": 1.0,
+    "frac_qrel_docs_in_corpus": 1.0
+   },
+   "flags": []
+  },
+  "mteb2.26.23": {
+   "configs": {
+    "corpus": {
+     "rows": 19899,
+     "columns": [
+      "id",
+      "title",
+      "text"
+     ]
+    },
+    "instruction": {
+     "rows": 40,
+     "columns": [
+      "query-id",
+      "instruction"
+     ]
+    },
+    "qrel_diff": {
+     "rows": 20,
+     "columns": [
+      "query-id",
+      "corpus-ids"
+     ]
+    },
+    "qrels": {
+     "rows": 9480,
+     "columns": [
+      "query-id",
+      "corpus-id",
+      "score"
+     ]
+    },
+    "queries": {
+     "rows": 40,
+     "columns": [
+      "id",
+      "text",
+      "instruction"
+     ]
+    },
+    "top_ranked": {
+     "rows": 40,
+     "columns": [
+      "query-id",
+      "corpus-ids"
+     ]
+    }
+   },
+   "has_instruction_config": true,
+   "relevant_by_variant_suffix": {
+    "changed": 654,
+    "og": 1090
+   },
+   "qrel_diff_pairs": 436
+  },
+  "cross_version": {
+   "changed_pairs_v1": 436,
+   "changed_pairs_v2": 436,
+   "identical_sets": true,
+   "only_v1": 0,
+   "only_v2": 0,
+   "v1_relevant": {
+    "og": 1090,
+    "changed": 654
+   },
+   "v2_relevant": {
+    "changed": 654,
+    "og": 1090
+   }
+  }
+ },
+ "news21": {
+  "mteb1.7.27": {
+   "queries": {
+    "n": 32,
+    "columns": [
+     "_id",
+     "text",
+     "instruction_og",
+     "instruction_changed",
+     "short_query",
+     "keywords"
+    ],
+    "empty_instruction_og": 0,
+    "empty_instruction_changed": 0,
+    "identical_og_changed": 0,
+    "duplicate_ids": 0,
+    "sample": {
+     "id": "937",
+     "instruction_og": "China recently discovered a new coronavirus strain that is similar to MERS.  Tell me about the symptoms of MERS, the incubation period for infection, and the le",
+     "instruction_changed": "China recently discovered a new coronavirus strain that is similar to MERS.  Tell me about the symptoms of MERS, the incubation period for infection, and the le"
+    }
+   },
+   "qrels": {
+    "rows_og": 4277,
+    "rows_changed": 4277,
+    "same_key_set": true,
+    "only_in_og": 0,
+    "only_in_changed": 0,
+    "score_values_og": {
+     "2.0": 635,
+     "8.0": 137,
+     "0.0": 3085,
+     "4.0": 295,
+     "16.0": 125
+    },
+    "score_values_changed": {
+     "0.0": 3754,
+     "4.0": 140,
+     "2.0": 269,
+     "8.0": 63,
+     "16.0": 51
+    },
+    "relevant_og": 1192,
+    "relevant_changed": 523,
+    "query_ids_match_queries": true
+   },
+   "changed_docs": {
+    "total": 669,
+    "narrowing_og_rel_to_changed_nonrel": 669,
+    "widening_og_nonrel_to_changed_rel": 0,
+    "regrade_both_rel": 0,
+    "per_query": {
+     "min": 4,
+     "median": 17.0,
+     "max": 56,
+     "n": 32
+    },
+    "queries_with_zero_changed": 0
+   },
+   "top_ranked": {
+    "columns": [
+     "qid",
+     "pid"
+    ],
+    "queries": 32,
+    "pool_size": {
+     "min": 1000,
+     "median": 1000.0,
+     "max": 1000,
+     "n": 32
+    },
+    "frac_judged_in_pool": 1.0,
+    "frac_relevant_og_in_pool": 1.0,
+    "frac_changed_docs_in_pool": 1.0,
+    "query_ids_match_queries": true
+   },
+   "corpus": {
+    "n_docs": 30921,
+    "sample_ids": [
+     "0005b5a0b0c0c11dcf4b510399d4e281_0",
+     "00076f2d9a70ad5989582eb1e48de954_0",
+     "000b4674-4a90-11e5-8ab4-c73967a143d3_1"
+    ],
+    "frac_pool_ids_in_corpus": 1.0,
+    "frac_qrel_docs_in_corpus": 1.0
+   },
+   "flags": []
+  },
+  "mteb2.26.23": {
+   "configs": {
+    "corpus": {
+     "rows": 30921,
+     "columns": [
+      "id",
+      "title",
+      "text"
+     ]
+    },
+    "qrel_diff": {
+     "rows": 32,
+     "columns": [
+      "query-id",
+      "corpus-ids"
+     ]
+    },
+    "qrels": {
+     "rows": 8554,
+     "columns": [
+      "query-id",
+      "corpus-id",
+      "score"
+     ]
+    },
+    "queries": {
+     "rows": 64,
+     "columns": [
+      "id",
+      "text",
+      "instruction"
+     ]
+    },
+    "top_ranked": {
+     "rows": 64,
+     "columns": [
+      "query-id",
+      "corpus-ids"
+     ]
+    }
+   },
+   "has_instruction_config": false,
+   "relevant_by_variant_suffix": {
+    "og": 1192,
+    "changed": 523
+   },
+   "qrel_diff_pairs": 669
+  },
+  "cross_version": {
+   "changed_pairs_v1": 669,
+   "changed_pairs_v2": 669,
+   "identical_sets": true,
+   "only_v1": 0,
+   "only_v2": 0,
+   "v1_relevant": {
+    "og": 1192,
+    "changed": 523
+   },
+   "v2_relevant": {
+    "og": 1192,
+    "changed": 523
+   }
+  }
+ }
+}

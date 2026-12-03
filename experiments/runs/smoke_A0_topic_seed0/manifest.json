@@ -1,0 +1,25 @@
+{
+ "WARNING": "SYNTHETIC SMOKE RUN: oracle structure/evidence where used. Not a FollowIR result.",
+ "candidate_pool_hash": "aacc9e6cbf436622fb3b34798bde1e8bde72e4610ac1512c2b29d44548750103",
+ "dataset": "synthetic_smoke",
+ "dataset_hash": "29de99c73575d6a0e5b033a7581ff12e05ceedf7dcf0b0790ca1219d42d19e45",
+ "dataset_provenance": {
+  "authored_by": "implementer (Claude), not human annotators",
+  "label": "SYNTHETIC_SMOKE_DATA_NOT_FOLLOWIR"
+ },
+ "git_dirty": true,
+ "git_sha": "c890e735653f85760f7917eaa301a1e8b193cdb2",
+ "method": "A0_topic",
+ "metric_impl": "structir.evaluation (independent; fixture-checked against official MTEB 1.7.27/2.26.23 p-MRR)",
+ "model_revision": null,
+ "package_versions": {
+  "pytest": "9.1.1",
+  "pytrec_eval-terrier": "0.5.11",
+  "pyyaml": "6.0.3",
+  "structir": "0.0.1"
+ },
+ "platform": "Linux-6.18.44-fc-v165-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "seed": 0,
+ "timestamp_utc": "2026-10-27T06:09:07+00:00"
+}

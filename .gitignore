@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# Never commit corpora or third-party document text (see docs/reproduction_audit.md, licensing)
+data/raw/*
+!data/raw/.gitkeep
+data/intermediate/*
+!data/intermediate/.gitkeep
+# Large run outputs are kept locally; small smoke runs are committed explicitly
+experiments/runs/*
+!experiments/runs/.gitkeep
+!experiments/runs/smoke_*/
+.env
+
+# Pilot annotation kits contain FollowIR instruction text (licence unresolved): keep local
+data/annotations/pilot_*/
+logs/

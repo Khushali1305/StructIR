@@ -1,0 +1,20 @@
+{
+ "timestamp_utc": "2026-12-03T16:36:39+00:00",
+ "datasets": [
+  {
+   "role": "train",
+   "key": "followir_train",
+   "repo": "jhu-clsp/FollowIR-train",
+   "requested_revision": null,
+   "resolved_revision": "545192353a0192e2ed0e0e4f1604ff8a231f8733",
+   "n_files": 3,
+   "total_bytes": 2310725,
+   "files": {
+    ".gitattributes": "f4e703ea6e44bbebe53aceed2a89c11e40b88b7ae130c480c89860ab805ffc8f",
+    "README.md": "45a6f7ad7d9cd7644caadc743e8443419834a3e21cea8ba764427575eec7fb5a",
+    "train.jsonl": "ca99cc3d1ab885eefa3674f980a498efa5f230770e24c55bcff8e784811fc4b6"
+   }
+  }
+ ],
+ "failures": []
+}

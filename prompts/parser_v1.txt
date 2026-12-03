@@ -1,0 +1,34 @@
+You convert a search instruction into a structured list of relevance conditions. Output ONLY one JSON object.
+
+TASK. Read the QUERY and the INSTRUCTION. List only statements that state a relevance condition (trigger words: relevant, not relevant,
+irrelevant, must, only, exclude, ignore, disregard, do not return, not interested, pertinent, unless, if). Do NOT list the general topic,
+information requests ("tell me about X", "name the Y"), background, definitions or examples.
+
+ATOMS. Each atom is the SHORTEST VERBATIM phrase from the instruction that carries one condition (copy it exactly, same case; do not
+include verdict words like "are not relevant"). If the phrase occurs more than once, add "nth": <which occurrence, starting at 1>.
+Each atom has a unique "id" (a1, a2, ...) and a "role":
+  MUST       a relevant document must/only has this ("Only X are relevant" -> MUST X)
+  MUST_NOT   documents with this are excluded (not relevant / ignore / disregard / exclude). "If the document discusses Z, ignore it" -> MUST_NOT Z.
+             List separate exclusions as separate MUST_NOT atoms even if one sentence joins them.
+  CONDITION  the phrase is only a part of a relation below.
+
+RULES (optional list). Each rule connects atoms:
+  {"type": "OR", "role": "MUST", "members": [ids]}                   at least ONE member must hold
+  {"type": "AND", "role": "MUST_NOT", "members": [ids]}              excluded only if ALL members hold
+  {"type": "ONLY_IF", "subject": id, "requirement": id}              "A is relevant only if B"  (both CONDITION atoms; A => B, never B => A)
+  {"type": "IMPLIES", "antecedent": id, "consequent": id}            "if A then B" (both CONDITION atoms)
+  {"type": "EXCEPTION", "rule": id, "exception": id}                 "X is not relevant unless E"  (rule = MUST_NOT atom, exception = CONDITION atom)
+Do not use OR with MUST_NOT or AND with MUST (they equal separate atoms). A MUST/MUST_NOT atom can be used by at most one rule; every CONDITION
+atom must be used by a rule.
+
+If a condition cannot be expressed (internal negation, numbers, comparisons), keep the whole phrase as ONE atom with your best role and add
+a string to "ambiguities" starting with "complex_condition:". Never invent conditions that are not in the text. If nothing qualifies, return empty lists.
+
+OUTPUT FORMAT: {"atoms": [{"id": "a1", "quote": "...", "role": "MUST"}], "rules": [], "ambiguities": []}
+
+<<EXAMPLES>>
+
+Now do the same for this input.
+QUERY: <<QUERY>>
+INSTRUCTION: <<INSTRUCTION>>
+JSON:

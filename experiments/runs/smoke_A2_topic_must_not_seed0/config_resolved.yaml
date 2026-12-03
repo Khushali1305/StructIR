@@ -1,0 +1,18 @@
+dataset: synthetic_smoke
+method: A2_topic_must_not
+methods:
+- B0_bm25_query
+- B2_bm25_query_plus_instruction
+- A0_topic
+- A1_topic_must
+- A2_topic_must_not
+- A3_topic_must_must_not
+- A4_full
+seed: 0
+tie_break: doc_id_desc
+unknown_value: 0.0
+weights:
+  alpha: 1.0
+  beta: 1.0
+  delta: 1.0
+  gamma: 1.0

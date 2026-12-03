@@ -1,0 +1,5 @@
+(User-run output of scripts/diagnose_standard_metric.py, B2 official-style BM25, pasted 2026-11-17.)
+[robust04] rank=og qrels=og AP=16.86 nDCG@5=26.90 | rank=og qrels=changed AP=12.07 nDCG@5=15.83 | rank=changed qrels=og AP=17.47 | rank=changed qrels=changed AP=13.40
+[core17]   rank=og qrels=og AP=14.21 nDCG@5=18.49 | rank=og qrels=changed AP=8.07  nDCG@5=8.36  | rank=changed qrels=og AP=15.48 | rank=changed qrels=changed AP=8.75
+[news21]   rank=og qrels=og AP=34.47 nDCG@5=36.06 | rank=og qrels=changed AP=18.50 nDCG@5=19.30 | rank=changed qrels=og nDCG@5=37.08 | rank=changed qrels=changed nDCG@5=18.49
+AVERAGE of primary metric: og/og 22.38 (+9.18) | og/changed 13.15 (-0.05) | changed/og 23.34 (+10.14) | changed/changed 13.55 (+0.35)   [paper reference 13.2]

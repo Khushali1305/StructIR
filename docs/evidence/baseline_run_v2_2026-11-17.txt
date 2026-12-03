@@ -1,0 +1,5 @@
+(User-run output of scripts/run_baselines.py with paper-protocol scores, pasted by the user; not independently executed on the full data by the assistant. The assistant independently re-ran Core17 on a copy of the user's data and got identical numbers: corrected 14.21, paper-protocol 8.07, p-MRR -1.05.)
+[robust04] B0: corrected map 14.43 | paper-protocol 9.58 | p-MRR +0.00 ; B2: corrected 16.86 | paper-protocol 12.07 | p-MRR -3.10 (insertion -3.09)  paper 12.1 / -3.1 -> YES / YES
+[core17]   B0: 13.45 | 7.12 | +0.00 ; B2: 14.21 | 8.07 | -1.05 (insertion -1.03)  paper 8.1 / -1.1 -> YES / YES
+[news21]   B0: ndcg5 24.23 | 12.71 | +0.00 ; B2: 36.06 | 19.30 | -2.07 (insertion -2.07)  paper 19.3 / -2.1 -> YES / YES
+AVG B0: corrected 17.4, paper-protocol 9.8, p-MRR +0.0 ; AVG B2: corrected 22.4, paper-protocol 13.1, p-MRR -2.1  (paper 13.2 / -2.1; 13.1 vs 13.2 is rounding: mean of unrounded 13.147 vs mean of the paper's rounded values 13.17)

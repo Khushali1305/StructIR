@@ -1,0 +1,13 @@
+# Limitations (living document)
+- Synthetic smoke data is hand-written by the implementer, its qrels are consistent with the gold structure by construction, and A* methods use oracle structure + evidence. Smoke numbers say nothing about retrieval quality or about StructIR's hypotheses.
+- (Updated 2026-12-02) The official FollowIR evaluation data has been run with BM25 (reproduces paper Table 2) and with StructIR A0-A4 (rule parsers, lexical evidence). No neural model (dense, FollowIR-7B, LLM parser/judge) has been run yet: they need the user's GPU.
+- P0 parser handles four sentence templates only; it is a plumbing baseline.
+- Scorer weights (all 1) and the UNKNOWN treatment (0) are untuned defaults. There is no development split, so they were fixed a priori rather than tuned; a dev-tuned scorer might behave differently.
+- AP/nDCG here are not verified against MTEB's reported MAP cutoff; they match `pytrec_eval` on tests.
+- Near-duplicate leakage detection is not implemented (exact normalised match only).
+- **Single annotator.** There is no second annotator, so no inter-annotator agreement can be reported (README §7.3 step 2 not met), and no gold structure exists for the 104 real pairs. The oracle variant (P3) is therefore only run on the synthetic set.
+- **P0+ test-set exposure.** The cue patterns of P0+ were written after reading the test instructions (not qrels, not metrics). P0+ results are optimistic for a rule parser; P0 and P1 are the clean comparisons.
+- **E0 is keyword evidence.** It treats any mention of an excluded concept as satisfying the exclusion, which is the behaviour README §2 warns against. Its standard-metric losses are partly caused by this. E2 (LLM judge) is the semantic alternative.
+- **No conditional rules in practice.** The parsers found almost no conditional rules on the real data (P0+: 2 in Robust04), so A4 equals A3 and RQ2's conditional component is effectively untested.
+- **Small samples.** 52/20/32 pairs; intervals are wide, and three datasets times several comparisons are not corrected for multiplicity.
+- **Runs not tied to a git commit.** The working copy is not a git repository, so manifests record no git SHA; the zip file name and date identify the code version.

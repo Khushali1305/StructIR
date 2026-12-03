@@ -1,0 +1,36 @@
+{
+ "weights": {
+  "alpha": 1.0,
+  "beta": 0.20344958992297146,
+  "gamma": 0.17565527612110748,
+  "delta": 0.06972032934802899
+ },
+ "raw_coef": [
+  4.352613167880141,
+  0.8855373640985403,
+  0.7645594678523545,
+  0.30346562358917123
+ ],
+ "intercept": -3.751223388665525,
+ "n_used": 1776,
+ "n_dropped_unparsed": 0,
+ "n_nonzero_feature": {
+  "topical": 1699,
+  "must": 298,
+  "must_not": 399,
+  "conditional": 1
+ },
+ "cv_auc_grouped_5fold": [
+  0.7681660353535352,
+  0.7780531198373365,
+  0.7314203137902561,
+  0.7844920634920635,
+  0.7794388370469117
+ ],
+ "cv_auc_mean": 0.7683140739040206,
+ "topical_only_auc": 0.7435651739375275,
+ "parser": "p0plus",
+ "evidence": "e0",
+ "train_file": "data/raw/train/followir_train/train.jsonl",
+ "note": "Fit on FollowIR-train only; alpha rescaled to 1; ranking depends only on ratios."
+}

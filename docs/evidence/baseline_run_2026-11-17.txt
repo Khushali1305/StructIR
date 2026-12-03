@@ -1,0 +1,13 @@
+(User-run output of scripts/run_baselines.py on real data, pasted 2026-11-17; not independently executed by the assistant.)
+[robust04] pairs=52 pool=1000 changed_instances=722
+  B0_bm25_query                              map_og= 14.43  p-MRR= +0.00 (insertion tie-break:  +0.00)
+  B2_bm25_query_plus_instruction_official    map_og= 16.86  p-MRR= -3.10 (insertion tie-break:  -3.09)
+[core17] pairs=20 pool=1000 changed_instances=436
+  B0_bm25_query                              map_og= 13.45  p-MRR= +0.00 (insertion tie-break:  +0.00)
+  B2_bm25_query_plus_instruction_official    map_og= 14.21  p-MRR= -1.05 (insertion tie-break:  -1.03)
+[news21] pairs=32 pool=1000 changed_instances=669
+  B0_bm25_query                              ndcg5_og= 24.23  p-MRR= +0.00 (insertion tie-break:  +0.00)
+  B2_bm25_query_plus_instruction_official    ndcg5_og= 36.06  p-MRR= -2.07 (insertion tie-break:  -2.07)
+AVG B0_bm25_query: standard=17.4  p-MRR=+0.0
+AVG B2_bm25_query_plus_instruction_official: standard=22.4  p-MRR=-2.1
+paper BM25 avg (reference): {'standard_x100': 13.2, 'p_mrr_x100': -2.1}

@@ -1,0 +1,69 @@
+{
+ "timestamp_utc": "2026-12-02T18:33:13+00:00",
+ "datasets": [
+  {
+   "role": "eval",
+   "key": "mteb1.7.27/robust04",
+   "repo": "jhu-clsp/robust04-instructions",
+   "requested_revision": "a5a1c4fe2bc528ac12e83f8cdf82178da85d2f1d",
+   "resolved_revision": "a5a1c4fe2bc528ac12e83f8cdf82178da85d2f1d",
+   "n_files": 10,
+   "total_bytes": 117999862,
+   "files": {
+    ".gitattributes": "bf3aec564ba5fd0dae2578ea11cc00ed1e022bbefe65cf39219fe00aba87b421",
+    "README.md": "7e0c01f71db614de54ef29d4d9f73975000ed01f62a33f2cb1045e7085ce440e",
+    "corpus.jsonl": "8fc79bf2085b0946f14b9f15b2cc2969b1e04141cdb25decec8ec224c46174a3",
+    "empty_scores.json": "4be149e331884a2e584ea10d386359e3d6a4942c30c31c6d3ba30c1a87e88bac",
+    "qrels_changed/test.jsonl": "c080ff035bc12170cb722b03de8c6c468cf988e4d26949ba51f337da0bf186dd",
+    "qrels_changed/test.tsv": "cbcb4e97f6757fffd32a6bc74005e1fccbed5f38ce7de8b00e54a4b47c2cc6f1",
+    "qrels_og/test.jsonl": "ee622b0f856012f37af638c156fdeb85616a22e667ba232d1c195fb2617308db",
+    "qrels_og/test.tsv": "d0ce534eb1ca518040e95aeefb8f8f0343ac03b57619336757d45a48b28e1cef",
+    "queries.jsonl": "cd5d0e91aeb7fa62e79a8b929efed316e8a945a9c2f882979a2426974595f218",
+    "top_ranked.jsonl": "2393a10e64fedf3d31f29dc6369703ca2d752c34250985961e559dd6fbe2449a"
+   }
+  },
+  {
+   "role": "eval",
+   "key": "mteb1.7.27/core17",
+   "repo": "jhu-clsp/core17-instructions",
+   "requested_revision": "e39ff896cf3efbbdeeb950e6bd7c79f266995b07",
+   "resolved_revision": "e39ff896cf3efbbdeeb950e6bd7c79f266995b07",
+   "n_files": 10,
+   "total_bytes": 47051266,
+   "files": {
+    ".gitattributes": "5a0919eddad21f73399d17aa2262692b6a20d4768d17071e628813fcc139cd6e",
+    "README.md": "6066b94941932df24383d382f1613fa968e748cdba2718647e8b1993c55e09c3",
+    "corpus.jsonl": "a4b4f9d9be227f8a38ccc68632846b301294282eab90d2013bf9fd954d35192b",
+    "empty_scores.json": "43b428a42345c53f1ca6c4dd1de5c511d1f6c7f2ece799d779cdb03916cf5ccd",
+    "qrels_changed/test.jsonl": "c27243f4b1ab32008c62ace03cb6c75390ef2019a9b4b487798286bca2ab0872",
+    "qrels_changed/test.tsv": "ab7f5b7c0dfe333fe8aa4025773335b23c69db2c7646e1150ad5d9c831660f36",
+    "qrels_og/test.jsonl": "83915fb89fdad3d6cd0d07876761953137ed3bc684798da3426e798c2373656e",
+    "qrels_og/test.tsv": "c3ab671e79682e13824206dd413c9b5a5a44c98179ca9f4a2126543b4b0ae910",
+    "queries.jsonl": "4d6c0f11b969bdc3217bf3cbdd3f098ee80d94079a878cc8e9da7cc65cbc6795",
+    "top_ranked.jsonl": "c2bc9f778f2604bae6a73b481b0b8b4cbbb92fee5101089832843e77ef28be6a"
+   }
+  },
+  {
+   "role": "eval",
+   "key": "mteb1.7.27/news21",
+   "repo": "jhu-clsp/news21-instructions",
+   "requested_revision": "e0144086b45fe31ac125e9ac1a83b6a409bb6ca6",
+   "resolved_revision": "e0144086b45fe31ac125e9ac1a83b6a409bb6ca6",
+   "n_files": 10,
+   "total_bytes": 81683708,
+   "files": {
+    ".gitattributes": "efb27e3b9d9ed326f92fd70a6365b06598031c7269619a3ead7572c3a33df17d",
+    "README.md": "b65a958af3f6c88027d5337e1a03a3dc8bc6deac7ec8f6c2a1e0f480fe16816a",
+    "corpus.jsonl": "f0061703296ea8a75bebd20aee5f9ff20a85a2c6c27a3ccda08f879e6fdd518f",
+    "empty_scores.json": "67762b1c20fcdbff15bc7b959df5fd65adfd3876d9e1f59760fb63ae40ca233c",
+    "qrels_changed/test.jsonl": "c0c573dfb9d13e7f27824eb2a285da274f81f829dd486bdd3add6a1657b12042",
+    "qrels_changed/test.tsv": "be7b0cbb181359298c86a7eb030490f26fa5b85611dfa380492fd5a16cc3b8b4",
+    "qrels_og/test.jsonl": "0652cf6e6bc6708e85ac56a27ca5d66fb623cedd4502af5a37dc878ba1cb5990",
+    "qrels_og/test.tsv": "1b5d1bd9f136933db6fa4acb3fec162f5547e9b8b710113e6bdab0b42285a904",
+    "queries.jsonl": "3c6e6a078b9c8dc5022ab79df908883074d7652f412808bc4614d9d3aef56f2f",
+    "top_ranked.jsonl": "7a883543903c1bc27dde0084ecf5648cc7a41298dfc360e92a30b37bdc60064f"
+   }
+  }
+ ],
+ "failures": []
+}

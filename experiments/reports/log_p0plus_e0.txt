@@ -1,0 +1,35 @@
+  [robust04] 10/52 pairs (17s)
+  [robust04] 20/52 pairs (33s)
+  [robust04] 30/52 pairs (49s)
+  [robust04] 40/52 pairs (65s)
+  [robust04] 50/52 pairs (81s)
+[robust04] done in 89s; structure differs og/changed in 34/52 pairs; atoms {'must': 49, 'must_not': 144, 'conditional': 2}; TRUE labels 25249/127000
+  B0_bm25_query                      p-MRR  +0.00 [ +0.00,  +0.00]   MAP  14.43 [ 10.83,  18.58]
+  B2_bm25_query_plus_instruction     p-MRR  -3.10 [ -9.29,  +2.82]   MAP  16.86 [ 13.38,  20.97]
+  A0_topic                           p-MRR  +0.00 [ +0.00,  +0.00]   MAP  14.43 [ 10.83,  18.58]
+  A1_topic_must                      p-MRR  -0.02 [ -2.09,  +2.59]   MAP  15.01 [ 11.59,  18.89]
+  A2_topic_must_not                  p-MRR  +3.34 [ -2.00,  +9.04]   MAP  10.71 [  7.51,  14.39]
+  A3_topic_must_must_not             p-MRR  +3.36 [ -2.43,  +9.47]   MAP  11.41 [  8.42,  14.84]
+  A4_full                            p-MRR  +3.36 [ -2.43,  +9.47]   MAP  11.41 [  8.42,  14.84]
+  [core17] 10/20 pairs (15s)
+  [core17] 20/20 pairs (30s)
+[core17] done in 33s; structure differs og/changed in 12/20 pairs; atoms {'must': 14, 'must_not': 47, 'conditional': 0}; TRUE labels 6661/39000
+  B0_bm25_query                      p-MRR  +0.00 [ +0.00,  +0.00]   MAP  13.45 [  7.98,  20.34]
+  B2_bm25_query_plus_instruction     p-MRR  -1.05 [ -9.94,  +6.54]   MAP  14.21 [ 10.63,  19.28]
+  A0_topic                           p-MRR  +0.00 [ +0.00,  +0.00]   MAP  13.45 [  7.98,  20.34]
+  A1_topic_must                      p-MRR  +0.66 [ -0.56,  +2.22]   MAP  13.59 [  8.21,  20.62]
+  A2_topic_must_not                  p-MRR +16.65 [ +7.75, +27.50]   MAP  10.27 [  6.72,  15.47]
+  A3_topic_must_must_not             p-MRR +18.26 [ +7.90, +30.66]   MAP  11.99 [  7.34,  18.07]
+  A4_full                            p-MRR +18.26 [ +7.90, +30.66]   MAP  11.99 [  7.34,  18.07]
+  [news21] 10/32 pairs (2s)
+  [news21] 20/32 pairs (4s)
+  [news21] 30/32 pairs (5s)
+[news21] done in 10s; structure differs og/changed in 27/32 pairs; atoms {'must': 14, 'must_not': 51, 'conditional': 0}; TRUE labels 9752/48000
+  B0_bm25_query                      p-MRR  +0.00 [ +0.00,  +0.00]   nDCG@5  24.23 [ 15.97,  33.16]
+  B2_bm25_query_plus_instruction     p-MRR  -2.07 [ -5.77,  +1.52]   nDCG@5  36.06 [ 27.20,  45.13]
+  A0_topic                           p-MRR  +0.00 [ +0.00,  +0.00]   nDCG@5  24.23 [ 15.97,  33.16]
+  A1_topic_must                      p-MRR  +0.05 [ -7.44,  +7.37]   nDCG@5  24.23 [ 15.97,  33.16]
+  A2_topic_must_not                  p-MRR +16.73 [ +5.85, +28.63]   nDCG@5  18.94 [ 11.45,  27.09]
+  A3_topic_must_must_not             p-MRR +15.49 [ +1.72, +29.24]   nDCG@5  18.94 [ 11.45,  27.09]
+  A4_full                            p-MRR +15.49 [ +1.72, +29.24]   nDCG@5  18.94 [ 11.45,  27.09]
+report: experiments/reports/structir_p0plus_e0.md

@@ -1,0 +1,10 @@
+{
+ "map_changed": 0.836111111111111,
+ "map_og": 0.9833333333333333,
+ "n_changed_instances": 4,
+ "n_pairs": 2,
+ "ndcg5_changed": 0.858666172650185,
+ "ndcg5_og": 0.934397461243829,
+ "p_mrr": 0.3392857142857143,
+ "tie_break": "doc_id_desc"
+}
